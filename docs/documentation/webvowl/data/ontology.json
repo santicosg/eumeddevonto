@@ -1,0 +1,2161 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://schema.org", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema", "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto", "http://xmlns.com/foaf/0.1" ],
+    "title" : {
+      "en" : "EUMedDevOnto - European Medical Device Ontology"
+    },
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "version" : "1.0.0",
+    "author" : [ "Santi Cos" ],
+    "description" : {
+      "en" : "OWL-DL ontology modelling the European catalogue of high-risk medical devices and in-vitro diagnostics under MDR (EU 2017/745) and IVDR (EU 2017/746). Covers devices, manufacturers, risks, incidents and Field Safety Corrective Actions (FSCA) registered in EUDAMED."
+    },
+    "labels" : {
+      "undefined" : "EUMedDevOnto - European Medical Device Ontology"
+    },
+    "comments" : {
+      "en" : "An ontology for the formal representation and traceability of medical devices within the European regulatory framework"
+    },
+    "other" : {
+      "license" : [ {
+        "identifier" : "license",
+        "language" : "undefined",
+        "value" : "https://creativecommons.org/licenses/by/4.0/",
+        "type" : "iri"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "en",
+        "value" : "Santi Cos",
+        "type" : "label"
+      } ],
+      "created" : [ {
+        "identifier" : "created",
+        "language" : "undefined",
+        "value" : "2026-04-15",
+        "type" : "label"
+      } ],
+      "preferredNamespacePrefix" : [ {
+        "identifier" : "preferredNamespacePrefix",
+        "language" : "undefined",
+        "value" : "emdo",
+        "type" : "label"
+      } ],
+      "publisher" : [ {
+        "identifier" : "publisher",
+        "language" : "undefined",
+        "value" : "Santi Cos",
+        "type" : "label"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "1.0.0",
+        "type" : "label"
+      } ],
+      "preferredNamespaceUri" : [ {
+        "identifier" : "preferredNamespaceUri",
+        "language" : "undefined",
+        "value" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+        "type" : "label"
+      } ],
+      "title" : [ {
+        "identifier" : "title",
+        "language" : "en",
+        "value" : "EUMedDevOnto - European Medical Device Ontology",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "owl:Class"
+  }, {
+    "id" : "4",
+    "type" : "owl:Class"
+  }, {
+    "id" : "17",
+    "type" : "owl:Class"
+  }, {
+    "id" : "19",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "24",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "26",
+    "type" : "owl:Class"
+  }, {
+    "id" : "28",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "29",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "30",
+    "type" : "owl:Class"
+  }, {
+    "id" : "32",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "33",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  }, {
+    "id" : "34",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "36",
+    "type" : "owl:Class"
+  }, {
+    "id" : "40",
+    "type" : "owl:Class"
+  }, {
+    "id" : "22",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "27",
+    "type" : "owl:Class"
+  }, {
+    "id" : "6",
+    "type" : "owl:Class"
+  }, {
+    "id" : "14",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "42",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "10",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "43",
+    "type" : "owl:Class"
+  }, {
+    "id" : "44",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "45",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "46",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "51",
+    "type" : "owl:Class"
+  }, {
+    "id" : "52",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "53",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "16",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "59",
+    "type" : "owl:Class"
+  }, {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "65",
+    "type" : "owl:Class"
+  }, {
+    "id" : "39",
+    "type" : "owl:Class"
+  }, {
+    "id" : "38",
+    "type" : "owl:Class"
+  }, {
+    "id" : "68",
+    "type" : "owl:Class"
+  }, {
+    "id" : "31",
+    "type" : "owl:Class"
+  }, {
+    "id" : "37",
+    "type" : "owl:Class"
+  }, {
+    "id" : "47",
+    "type" : "owl:Class"
+  }, {
+    "id" : "61",
+    "type" : "owl:Class"
+  }, {
+    "id" : "56",
+    "type" : "owl:Class"
+  }, {
+    "id" : "94",
+    "type" : "owl:Class"
+  }, {
+    "id" : "9",
+    "type" : "owl:Class"
+  }, {
+    "id" : "48",
+    "type" : "owl:Class"
+  }, {
+    "id" : "49",
+    "type" : "owl:Class"
+  }, {
+    "id" : "73",
+    "type" : "owl:Class"
+  }, {
+    "id" : "111",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "71",
+    "type" : "owl:Class"
+  }, {
+    "id" : "60",
+    "type" : "owl:Class"
+  }, {
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "50",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InfectionRisk",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InfectionRisk",
+      "en" : "Infection Risk"
+    },
+    "comment" : {
+      "en" : "Risk of microbial contamination associated with the device."
+    },
+    "id" : "0",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "FSCA",
+      "en" : "Field Safety Corrective Action"
+    },
+    "subClasses" : [ "5", "6", "7", "3" ],
+    "comment" : {
+      "en" : "Action taken by a manufacturer to reduce the risk of death or serious deterioration of health associated with a device already on the market."
+    },
+    "id" : "4"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DiagnosticRisk",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DiagnosticRisk",
+      "en" : "Diagnostic Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-015",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "IVD test fails to detect target condition in an affected individual."
+      },
+      "labels" : {
+        "IRI-based" : "RSK-015",
+        "en" : "False negative result"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk of diagnostic error produced by an IVD device (false positive, false negative)."
+    },
+    "id" : "17",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InjuryRisk",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InjuryRisk",
+      "en" : "Injury Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-003",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Thrombus formation on the device surface leading to embolic events."
+      },
+      "labels" : {
+        "IRI-based" : "RSK-003",
+        "en" : "RSK-003"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk of direct harm to the patient caused by the device."
+    },
+    "id" : "19",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "23",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "24",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://xmlns.com/foaf/0.1/Organization",
+    "baseIri" : "http://xmlns.com/foaf/0.1",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Organization"
+    },
+    "subClasses" : [ "9", "27" ],
+    "attributes" : [ "external" ],
+    "id" : "26"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "28",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "29",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveDevice",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveDevice",
+      "en" : "Active Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-007",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Diagnostic ultrasound imaging system."
+      },
+      "labels" : {
+        "IRI-based" : "DEV-007",
+        "en" : "ACUSON Sequoia Ultrasound"
+      }
+    } ],
+    "subClasses" : [ "31" ],
+    "comment" : {
+      "en" : "Device whose functioning depends on a source of electrical or other non-human energy."
+    },
+    "id" : "30",
+    "superClasses" : [ "12" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "32",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "33",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SafetyAlert",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SafetyAlert",
+      "en" : "Safety Alert"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-001",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Anticoagulation protocol update issued for HeartMate 3 to reduce thrombosis risk."
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-001",
+        "en" : "FSCA-001"
+      }
+    } ],
+    "comment" : {
+      "en" : "Communication to users warning about a newly identified risk."
+    },
+    "id" : "3",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "34",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Incident",
+      "en" : "Incident"
+    },
+    "subClasses" : [ "37", "38", "39" ],
+    "comment" : {
+      "en" : "Reported adverse event involving one or more medical devices."
+    },
+    "id" : "36"
+  }, {
+    "iri" : "http://schema.org/MedicalDevice",
+    "baseIri" : "http://schema.org",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MedicalDevice"
+    },
+    "subClasses" : [ "12" ],
+    "attributes" : [ "external" ],
+    "id" : "40"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "22",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CompetentAuthority",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CompetentAuthority",
+      "en" : "Competent Authority"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "German competent authority for medical devices."
+      },
+      "labels" : {
+        "IRI-based" : "BfArM",
+        "en" : "Bundesinstitut fur Arzneimittel und Medizinprodukte"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#HPRA",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Irish competent authority for medical devices."
+      },
+      "labels" : {
+        "IRI-based" : "HPRA",
+        "en" : "Health Products Regulatory Authority"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ANSM",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "French competent authority for medicinal products and medical devices."
+      },
+      "labels" : {
+        "IRI-based" : "ANSM",
+        "en" : "Agence nationale de securite du medicament"
+      }
+    } ],
+    "comment" : {
+      "en" : "National regulatory body designated by a Member State to enforce MDR/IVDR."
+    },
+    "id" : "27",
+    "superClasses" : [ "26" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#UserNotice",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "UserNotice",
+      "en" : "User Notice"
+    },
+    "comment" : {
+      "en" : "Information notice sent to users without requiring immediate action."
+    },
+    "id" : "6",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "14",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "42",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "10",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ImplantableDevice",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ImplantableDevice",
+      "en" : "Implantable Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-003",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Transcatheter aortic valve replacement (TAVI)."
+      },
+      "labels" : {
+        "IRI-based" : "DEV-003",
+        "en" : "Portico Transcatheter Heart Valve"
+      }
+    } ],
+    "subClasses" : [ "31" ],
+    "comment" : {
+      "en" : "Device intended to be totally or partially introduced into the human body and remain after the procedure."
+    },
+    "id" : "43",
+    "superClasses" : [ "12" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "44",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "45",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "46",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Risk",
+      "en" : "Risk"
+    },
+    "subClasses" : [ "0", "17", "19", "47", "48", "49", "50" ],
+    "comment" : {
+      "en" : "Identified risk in the IMDRF nomenclature that may affect a device."
+    },
+    "id" : "1"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Probability",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Probability",
+      "en" : "Probability"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Low",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Low probability of occurrence."
+      },
+      "labels" : {
+        "IRI-based" : "Low",
+        "en" : "Low"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Medium",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Medium probability of occurrence."
+      },
+      "labels" : {
+        "IRI-based" : "Medium",
+        "en" : "Medium"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#High",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "High probability of occurrence."
+      },
+      "labels" : {
+        "IRI-based" : "High",
+        "en" : "High"
+      }
+    } ],
+    "comment" : {
+      "en" : "Enumeration of probability levels (Low, Medium, High)."
+    },
+    "id" : "51"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "52",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "53",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "16",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Recall",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Recall",
+      "en" : "Recall"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-002",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Voluntary recall of Micra AV lots manufactured 2022-09 to 2023-03 due to premature battery depletion."
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-002",
+        "en" : "FSCA-002 Recall"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-010",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Recall of cobas SARS-CoV-2 reagent lots CV-2024-0312 to CV-2024-0318."
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-010",
+        "en" : "FSCA-010 Recall"
+      }
+    } ],
+    "comment" : {
+      "en" : "Physical removal of a device from the market or its replacement."
+    },
+    "id" : "7",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RiskClass",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "RiskClass",
+      "en" : "Risk Class"
+    },
+    "subClasses" : [ "60", "61" ],
+    "comment" : {
+      "en" : "Classification band assigned to a device according to MDR Annex VIII or IVDR Annex VIII."
+    },
+    "id" : "59"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InSituCorrection",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InSituCorrection",
+      "en" : "In-Situ Correction"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-015",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Security patch 3.0.1 mandatory on hemodialysis machines with network connectivity module v2.x."
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-015",
+        "en" : "FSCA-015 In-Situ Correction"
+      }
+    } ],
+    "comment" : {
+      "en" : "Corrective action performed on the installed device (e.g. firmware update)."
+    },
+    "id" : "5",
+    "superClasses" : [ "4" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Regulation",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Regulation",
+      "en" : "Regulation"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDR",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Regulation EU 2017/746 on in vitro diagnostic medical devices."
+      },
+      "labels" : {
+        "IRI-based" : "IVDR",
+        "en" : "In Vitro Diagnostic Regulation"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Regulation EU 2017/745 on medical devices."
+      },
+      "labels" : {
+        "IRI-based" : "MDR",
+        "en" : "Medical Device Regulation"
+      }
+    } ],
+    "comment" : {
+      "en" : "European regulatory framework governing a device (MDR or IVDR)."
+    },
+    "id" : "65"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CriticalIncident",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CriticalIncident",
+      "en" : "Critical Incident"
+    },
+    "comment" : {
+      "en" : "Derived class for incidents materialising a risk of Critical severity (populated via SWRL)."
+    },
+    "id" : "39",
+    "superClasses" : [ "36" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#NearMissIncident",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NearMissIncident",
+      "en" : "Near-Miss Incident"
+    },
+    "comment" : {
+      "en" : "Event that could have resulted in harm but did not."
+    },
+    "id" : "38",
+    "superClasses" : [ "36" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Country",
+      "en" : "Country"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Italy",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Italy - EU member state."
+      },
+      "labels" : {
+        "IRI-based" : "Italy",
+        "en" : "Italy"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#France",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "France - EU member state."
+      },
+      "labels" : {
+        "IRI-based" : "France",
+        "en" : "France"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Germany - EU member state."
+      },
+      "labels" : {
+        "IRI-based" : "Germany",
+        "en" : "Germany"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Ireland",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Ireland - EU member state."
+      },
+      "labels" : {
+        "IRI-based" : "Ireland",
+        "en" : "Ireland"
+      }
+    } ],
+    "comment" : {
+      "en" : "EU Member State or EEA country where a manufacturer is established or an incident is reported."
+    },
+    "id" : "68"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveImplant",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ActiveImplant",
+      "en" : "Active Implant"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-002",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Leadless cardiac pacemaker for atrioventricular synchrony."
+      },
+      "labels" : {
+        "IRI-based" : "DEV-002",
+        "en" : "Micra AV Pacing System"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-011",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Sustained-release fluocinolone acetonide ocular implant."
+      },
+      "labels" : {
+        "IRI-based" : "DEV-011",
+        "en" : "Iluvien Intravitreal Implant"
+      }
+    } ],
+    "comment" : {
+      "en" : "Active device intended to be implanted in the human body (e.g. pacemaker, cochlear implant)."
+    },
+    "id" : "31",
+    "superClasses" : [ "43", "30" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SeriousIncident",
+      "en" : "Serious Incident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-012",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "cobas SARS-CoV-2 assay failed to detect Omicron BA.2.86 subvariant in seven samples."
+      },
+      "labels" : {
+        "IRI-based" : "INC-012",
+        "en" : "Incident INC-012"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-001",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "HeartMate 3 LVAD patient developed ischemic stroke 6 months post-implant; device thrombus confirmed."
+      },
+      "labels" : {
+        "IRI-based" : "INC-001",
+        "en" : "INC-001"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-002",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected."
+      },
+      "labels" : {
+        "IRI-based" : "INC-002",
+        "en" : "Incident INC-002"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-018",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Hemodialysis machine web interface exposed allowing unauthorised session access."
+      },
+      "labels" : {
+        "IRI-based" : "INC-018",
+        "en" : "Incident INC-018"
+      }
+    } ],
+    "comment" : {
+      "en" : "Incident that led or might have led to death or serious deterioration of health."
+    },
+    "id" : "37",
+    "superClasses" : [ "36" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MalfunctionRisk",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MalfunctionRisk",
+      "en" : "Malfunction Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-009",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "End-of-life reached earlier than specified, risking therapy interruption."
+      },
+      "labels" : {
+        "IRI-based" : "RSK-009",
+        "en" : "Battery depletion - premature"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk related to the failure of a component or function of the device."
+    },
+    "id" : "47",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDRRiskClass",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "IVDRRiskClass",
+      "en" : "IVDR Risk Class"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassA",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Lowest risk band under IVDR."
+      },
+      "labels" : {
+        "IRI-based" : "ClassA",
+        "en" : "Class A"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassB",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Medium-low risk band under IVDR."
+      },
+      "labels" : {
+        "IRI-based" : "ClassB",
+        "en" : "Class B"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassC",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Medium-high risk band under IVDR (e.g. HbA1c, HIV screening)."
+      },
+      "labels" : {
+        "IRI-based" : "ClassC",
+        "en" : "Class C"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassD",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Highest risk band under IVDR (e.g. HIV confirmation, blood screening)."
+      },
+      "labels" : {
+        "IRI-based" : "ClassD",
+        "en" : "Class D"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk band under Regulation EU 2017/746 (A, B, C, D)."
+    },
+    "id" : "61",
+    "superClasses" : [ "59" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SingleUseDevice",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SingleUseDevice",
+      "en" : "Single-Use Device"
+    },
+    "comment" : {
+      "en" : "Device intended to be used on one patient during a single procedure and then discarded."
+    },
+    "id" : "56",
+    "superClasses" : [ "12" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Severity",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Severity",
+      "en" : "Severity"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Moderate",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Severity manageable without invasive intervention."
+      },
+      "labels" : {
+        "IRI-based" : "Moderate",
+        "en" : "Moderate"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Serious",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Severity that may require surgical intervention or hospitalisation."
+      },
+      "labels" : {
+        "IRI-based" : "Serious",
+        "en" : "Serious"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "labels" : {
+        "IRI-based" : "Critical"
+      }
+    } ],
+    "comment" : {
+      "en" : "Enumeration of severity levels (Critical, Serious, Moderate)."
+    },
+    "id" : "94"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Manufacturer",
+      "en" : "Manufacturer"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-005",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "German manufacturer of in vitro diagnostic systems."
+      },
+      "labels" : {
+        "IRI-based" : "MAN-005",
+        "en" : "Roche Diagnostics GmbH"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-003",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "German manufacturer of diagnostic imaging systems."
+      },
+      "labels" : {
+        "IRI-based" : "MAN-003",
+        "en" : "Siemens Healthineers AG"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-002",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "German subsidiary of Abbott for cardiovascular devices."
+      },
+      "labels" : {
+        "IRI-based" : "MAN-002",
+        "en" : "Abbott Medical Devices"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-001",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Irish-based global manufacturer of cardiac and neurological devices."
+      },
+      "labels" : {
+        "IRI-based" : "MAN-001",
+        "en" : "MAN-001"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-011",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Manufacturer of active implants and ocular devices."
+      },
+      "labels" : {
+        "IRI-based" : "MAN-011",
+        "en" : "LivaNova PLC"
+      }
+    } ],
+    "comment" : {
+      "en" : "Legal entity responsible for the design, manufacture and registration of a medical device."
+    },
+    "id" : "9",
+    "superClasses" : [ "26" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MaterialRisk",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MaterialRisk",
+      "en" : "Material Risk"
+    },
+    "comment" : {
+      "en" : "Risk caused by the biocompatibility or wear of the materials used in the device."
+    },
+    "id" : "48",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SoftwareRisk",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SoftwareRisk",
+      "en" : "Software Risk"
+    },
+    "comment" : {
+      "en" : "Risk originating from a software defect in the device firmware or application."
+    },
+    "id" : "49",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SelfTestDevice",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "SelfTestDevice",
+      "en" : "Self-Test Device"
+    },
+    "comment" : {
+      "en" : "IVD device intended by the manufacturer to be used by lay persons in a home environment."
+    },
+    "id" : "73",
+    "superClasses" : [ "71" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#date",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "111",
+    "label" : {
+      "IRI-based" : "date"
+    }
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InVitroDiagnosticDevice",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "InVitroDiagnosticDevice",
+      "en" : "In-Vitro Diagnostic Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-017",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Molecular diagnostic test for SARS-CoV-2 detection."
+      },
+      "labels" : {
+        "IRI-based" : "DEV-017",
+        "en" : "cobas SARS-CoV-2 RT-PCR Test"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-016",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Automated immunoassay analyser for clinical laboratory."
+      },
+      "labels" : {
+        "IRI-based" : "DEV-016",
+        "en" : "cobas e 801 Immunoassay Analyzer"
+      }
+    } ],
+    "subClasses" : [ "73" ],
+    "comment" : {
+      "en" : "Device used for examination of specimens derived from the human body under IVDR regulation."
+    },
+    "id" : "71",
+    "superClasses" : [ "12" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MDRRiskClass",
+      "en" : "MDR Risk Class"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassI",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Lowest risk band under MDR (e.g. bandages, stethoscopes)."
+      },
+      "labels" : {
+        "IRI-based" : "ClassI",
+        "en" : "Class I"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIIa",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Medium-low risk band under MDR (e.g. diagnostic ultrasound)."
+      },
+      "labels" : {
+        "IRI-based" : "ClassIIa",
+        "en" : "Class IIa"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIIb",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Medium-high risk band under MDR (e.g. ventilators, infusion pumps)."
+      },
+      "labels" : {
+        "IRI-based" : "ClassIIb",
+        "en" : "Class IIb"
+      }
+    }, {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIII",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Highest risk band under MDR (e.g. active implants, cardiovascular stents)."
+      },
+      "labels" : {
+        "IRI-based" : "ClassIII",
+        "en" : "ClassIII"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk band under Regulation EU 2017/745 (I, IIa, IIb, III)."
+    },
+    "id" : "60",
+    "superClasses" : [ "59" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "annotations" : {
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "http://dbpedia.org/resource/Medical_device",
+        "type" : "iri"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Device",
+      "en" : "Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-001",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Left ventricular assist device for end-stage heart failure patients."
+      },
+      "labels" : {
+        "IRI-based" : "DEV-001",
+        "en" : "HeartMate 3 LVAD"
+      }
+    } ],
+    "subClasses" : [ "71", "43", "30", "56" ],
+    "comment" : {
+      "en" : "A medical device registered in EUDAMED under MDR or IVDR regulation."
+    },
+    "id" : "12",
+    "superClasses" : [ "40" ]
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CybersecurityRisk",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "CybersecurityRisk",
+      "en" : "Cybersecurity Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-018",
+      "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+      "comment" : {
+        "en" : "Exploitable software vulnerability enabling unauthorised device access."
+      },
+      "labels" : {
+        "IRI-based" : "RSK-018",
+        "en" : "Cybersecurity vulnerability"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk arising from an exploitable software vulnerability."
+    },
+    "id" : "50",
+    "superClasses" : [ "1" ]
+  } ],
+  "property" : [ {
+    "id" : "2",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "8",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "11",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "13",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "15",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "18",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "20",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "21",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "25",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "35",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "41",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "54",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "55",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "57",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "58",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "62",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "63",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "64",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "66",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "67",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "69",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "70",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "72",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "74",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "75",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "76",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "77",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "78",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "79",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "80",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "81",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "82",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "83",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "84",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "85",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "86",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "87",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "88",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "89",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "90",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "91",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "92",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "93",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "95",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "96",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "97",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "98",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "99",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "100",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "101",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "102",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "103",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "104",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "105",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "106",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "107",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "108",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "109",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "110",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "112",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "113",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "114",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "115",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "116",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "117",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "118",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "119",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "120",
+    "type" : "owl:objectProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "range" : "4",
+    "domain" : "3",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "2"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eudamedSRN",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "10",
+    "label" : {
+      "IRI-based" : "eudamedSRN",
+      "en" : "EUDAMED SRN"
+    },
+    "domain" : "9",
+    "comment" : {
+      "en" : "Single Registration Number assigned by EUDAMED to manufacturers."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "8"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#fscaAffectsDevice",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "12",
+    "label" : {
+      "IRI-based" : "fscaAffectsDevice",
+      "en" : "FSCA affects device"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Property indicating that a Field Safety Corrective Action affects a specific device."
+    },
+    "attributes" : [ "object" ],
+    "id" : "11"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#imdrfCode",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "14",
+    "label" : {
+      "IRI-based" : "imdrfCode",
+      "en" : "IMDRF code"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "Normalised risk code from the IMDRF nomenclature."
+    },
+    "attributes" : [ "functional", "datatype" ],
+    "id" : "13"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#closureDate",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "16",
+    "label" : {
+      "IRI-based" : "closureDate",
+      "en" : "closure date"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "The date when the Field Safety Corrective Action was closed or completed."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "15"
+  }, {
+    "range" : "4",
+    "domain" : "7",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "18"
+  }, {
+    "range" : "4",
+    "domain" : "6",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "20"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#intendedPurpose",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "22",
+    "label" : {
+      "IRI-based" : "intendedPurpose",
+      "en" : "intended purpose"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "Manufacturer-declared intended purpose of the device."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "21"
+  }, {
+    "range" : "4",
+    "domain" : "5",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "25"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportDate",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "24",
+    "label" : {
+      "IRI-based" : "reportDate",
+      "en" : "report date"
+    },
+    "domain" : "36",
+    "comment" : {
+      "en" : "Date when the incident was reported to the competent authority."
+    },
+    "attributes" : [ "functional", "datatype" ],
+    "id" : "35"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isImplantable",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "29",
+    "label" : {
+      "IRI-based" : "isImplantable",
+      "en" : "is implantable"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "Boolean property indicating whether a device is implantable in the human body."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "41"
+  }, {
+    "range" : "12",
+    "domain" : "43",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "54"
+  }, {
+    "range" : "12",
+    "domain" : "56",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "55"
+  }, {
+    "range" : "12",
+    "domain" : "30",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "57"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasUDIDI",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "45",
+    "label" : {
+      "IRI-based" : "hasUDIDI",
+      "en" : "has UDI-DI"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "The Unique Device Identification - Device Identifier as required by EUDAMED database."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "58"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#affectsDeviceType",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "12",
+    "label" : {
+      "IRI-based" : "affectsDeviceType",
+      "en" : "affects device type"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "Establishes a direct semantic relationship between a Risk category and the types of Devices it can affect."
+    },
+    "attributes" : [ "object" ],
+    "id" : "62"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasCompetentAuthority",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "27",
+    "label" : {
+      "IRI-based" : "hasCompetentAuthority",
+      "en" : "has competent authority"
+    },
+    "domain" : "9",
+    "comment" : {
+      "en" : "Indicates the competent authority that oversees a manufacturer."
+    },
+    "attributes" : [ "object" ],
+    "id" : "63"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasManufacturer",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "9",
+    "label" : {
+      "IRI-based" : "hasManufacturer",
+      "en" : "has manufacturer"
+    },
+    "cardinality" : "1",
+    "domain" : "12",
+    "comment" : {
+      "en" : "Links a device to the legal manufacturer responsible for it."
+    },
+    "attributes" : [ "functional", "object" ],
+    "id" : "64"
+  }, {
+    "range" : "59",
+    "domain" : "61",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "66"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#locatedIn",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "68",
+    "label" : {
+      "IRI-based" : "locatedIn",
+      "en" : "located in"
+    },
+    "domain" : "9",
+    "comment" : {
+      "en" : "Country where the manufacturer is legally established."
+    },
+    "attributes" : [ "functional", "object" ],
+    "id" : "67"
+  }, {
+    "range" : "59",
+    "domain" : "60",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "69"
+  }, {
+    "range" : "12",
+    "domain" : "71",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "70"
+  }, {
+    "range" : "71",
+    "domain" : "73",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "72"
+  }, {
+    "range" : "1",
+    "domain" : "48",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "74"
+  }, {
+    "range" : "1",
+    "domain" : "47",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "75"
+  }, {
+    "range" : "1",
+    "domain" : "50",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "76"
+  }, {
+    "range" : "1",
+    "domain" : "49",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "77"
+  }, {
+    "range" : "1",
+    "domain" : "19",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "78"
+  }, {
+    "range" : "1",
+    "domain" : "17",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "79"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#status",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "23",
+    "label" : {
+      "IRI-based" : "status",
+      "en" : "status"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Current status of the FSCA (Open or Closed)."
+    },
+    "attributes" : [ "functional", "datatype" ],
+    "id" : "80"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#patientAge",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "33",
+    "label" : {
+      "IRI-based" : "patientAge",
+      "en" : "patient age"
+    },
+    "domain" : "36",
+    "comment" : {
+      "en" : "Age of the patient affected by the incident."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "81"
+  }, {
+    "range" : "1",
+    "domain" : "0",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "82"
+  }, {
+    "range" : "36",
+    "domain" : "39",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "83"
+  }, {
+    "range" : "36",
+    "domain" : "38",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "84"
+  }, {
+    "range" : "43",
+    "domain" : "31",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "85"
+  }, {
+    "range" : "40",
+    "domain" : "12",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "86"
+  }, {
+    "range" : "26",
+    "domain" : "27",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "87"
+  }, {
+    "range" : "26",
+    "domain" : "9",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "88"
+  }, {
+    "range" : "36",
+    "domain" : "37",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "89"
+  }, {
+    "range" : "30",
+    "domain" : "31",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "90"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#governedBy",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "65",
+    "label" : {
+      "IRI-based" : "governedBy",
+      "en" : "governed by"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "Links a medical device to the regulatory framework that governs it, such as MDR or IVDR."
+    },
+    "attributes" : [ "object" ],
+    "id" : "91"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isIVD",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "32",
+    "label" : {
+      "IRI-based" : "isIVD",
+      "en" : "is IVD"
+    },
+    "minCardinality" : "1",
+    "domain" : "12",
+    "comment" : {
+      "en" : "Boolean property that differentiates between medical devices and in vitro diagnostic devices (IVD). Required to distinguish MDR from IVDR regulatory frameworks."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "92"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasSeverity",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "94",
+    "label" : {
+      "IRI-based" : "hasSeverity",
+      "en" : "has severity"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "Property linking a risk to its severity level (Critical, High, Medium, Low)."
+    },
+    "attributes" : [ "object" ],
+    "id" : "93"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#udiDi",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "28",
+    "label" : {
+      "IRI-based" : "udiDi",
+      "en" : "UDI-DI"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "Unique Device Identification - Device Identifier as required by EUDAMED database."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "95"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#materializesRisk",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "1",
+    "label" : {
+      "IRI-based" : "materializesRisk",
+      "en" : "materializes risk"
+    },
+    "domain" : "36",
+    "comment" : {
+      "en" : "Identifies which catalogued IMDRF risk has materialised in the incident."
+    },
+    "attributes" : [ "object" ],
+    "id" : "96"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportedBy",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "9",
+    "label" : {
+      "IRI-based" : "reportedBy",
+      "en" : "reported by"
+    },
+    "domain" : "36",
+    "comment" : {
+      "en" : "Links an incident to the manufacturer or reporting entity that reported it."
+    },
+    "attributes" : [ "object" ],
+    "id" : "97"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#involvesDevice",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "12",
+    "label" : {
+      "IRI-based" : "involvesDevice",
+      "en" : "involves device"
+    },
+    "domain" : "36",
+    "comment" : {
+      "en" : "Associates an incident with the device that caused it."
+    },
+    "attributes" : [ "object" ],
+    "id" : "98"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isReusable",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "34",
+    "label" : {
+      "IRI-based" : "isReusable",
+      "en" : "is reusable"
+    },
+    "minCardinality" : "1",
+    "domain" : "12",
+    "comment" : {
+      "en" : "Boolean property indicating whether the device is designed for reuse or single-use only. Critical for patient safety and incident classification."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "99"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportedIn",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "68",
+    "label" : {
+      "IRI-based" : "reportedIn",
+      "en" : "reported in"
+    },
+    "domain" : "36",
+    "comment" : {
+      "en" : "Links an Incident to the Country where it was reported."
+    },
+    "attributes" : [ "object" ],
+    "id" : "100"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#deviceName",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "44",
+    "label" : {
+      "IRI-based" : "deviceName",
+      "en" : "device name"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "Commercial name of the device."
+    },
+    "attributes" : [ "functional", "datatype" ],
+    "id" : "101"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredFSCA",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "4",
+    "label" : {
+      "IRI-based" : "triggeredFSCA",
+      "en" : "triggers FSCA"
+    },
+    "domain" : "36",
+    "comment" : {
+      "en" : "Inverse of triggeredBy. Indicates that an FSCA is triggered by an Incident."
+    },
+    "attributes" : [ "object" ],
+    "id" : "102"
+  }, {
+    "range" : "7",
+    "domain" : "5",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "103"
+  }, {
+    "range" : "19",
+    "domain" : "0",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "104"
+  }, {
+    "range" : "47",
+    "domain" : "0",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "105"
+  }, {
+    "range" : "47",
+    "domain" : "19",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "106"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eventDate",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "46",
+    "label" : {
+      "IRI-based" : "eventDate",
+      "en" : "event date"
+    },
+    "domain" : "36",
+    "comment" : {
+      "en" : "The date when the adverse event actually occurred."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "107"
+  }, {
+    "range" : "37",
+    "domain" : "38",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "108"
+  }, {
+    "range" : "3",
+    "domain" : "7",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "109"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#involvesDevice",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "12",
+    "label" : {
+      "IRI-based" : "involvesDevice",
+      "en" : "involves device"
+    },
+    "domain" : "37",
+    "comment" : {
+      "en" : "Associates an incident with the device that caused it."
+    },
+    "attributes" : [ "object", "someValues" ],
+    "id" : "110"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredBy",
+    "inverse" : "102",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "36",
+    "label" : {
+      "IRI-based" : "triggeredBy",
+      "en" : "triggered by"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "Incident that triggered the opening of this FSCA."
+    },
+    "attributes" : [ "functional", "object" ],
+    "id" : "112"
+  }, {
+    "range" : "60",
+    "domain" : "61",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "113"
+  }, {
+    "range" : "3",
+    "domain" : "5",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "114"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isActive",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "42",
+    "label" : {
+      "IRI-based" : "isActive",
+      "en" : "is active"
+    },
+    "domain" : "12",
+    "comment" : {
+      "en" : "Boolean property indicating whether a device requires activation or has active components."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "115"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#authorizationNumber",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "52",
+    "label" : {
+      "IRI-based" : "authorizationNumber",
+      "en" : "authorization number"
+    },
+    "domain" : "9",
+    "comment" : {
+      "en" : "National authorization code assigned to the manufacturer."
+    },
+    "attributes" : [ "functional", "datatype" ],
+    "id" : "116"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#actionDate",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "111",
+    "label" : {
+      "IRI-based" : "actionDate",
+      "en" : "action date"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "The date when the corrective action (FSCA) was executed or implemented."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "117"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#detectionDate",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "53",
+    "label" : {
+      "IRI-based" : "detectionDate",
+      "en" : "detection date"
+    },
+    "domain" : "36",
+    "comment" : {
+      "en" : "The date when the adverse event or problem was first detected."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "118"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasRiskClass",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "59",
+    "label" : {
+      "IRI-based" : "hasRiskClass",
+      "en" : "has risk class"
+    },
+    "cardinality" : "1",
+    "domain" : "12",
+    "comment" : {
+      "en" : "Assigns an MDR or IVDR risk class to a device."
+    },
+    "attributes" : [ "functional", "object" ],
+    "id" : "119"
+  }, {
+    "iri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasProbability",
+    "baseIri" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+    "range" : "51",
+    "label" : {
+      "IRI-based" : "hasProbability",
+      "en" : "has probability"
+    },
+    "domain" : "1",
+    "comment" : {
+      "en" : "Indicates the probability level of a risk."
+    },
+    "attributes" : [ "object" ],
+    "id" : "120"
+  } ]
+}

@@ -1,0 +1,1843 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#"
+     xml:base="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto"
+     xmlns:dbr="http://dbpedia.org/resource/"
+     xmlns:dct="http://purl.org/dc/terms/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:vann="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#vann:"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:schema="http://schema.org/"
+     xmlns:eumeddevonto="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto">
+        <owl:versionIRI rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto/1.0.0"/>
+        <dct:created>2026-04-15</dct:created>
+        <dct:creator xml:lang="en">Santi Cos</dct:creator>
+        <dct:description xml:lang="en">OWL-DL ontology modelling the European catalogue of high-risk medical devices and in-vitro diagnostics under MDR (EU 2017/745) and IVDR (EU 2017/746). Covers devices, manufacturers, risks, incidents and Field Safety Corrective Actions (FSCA) registered in EUDAMED.</dct:description>
+        <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <dct:publisher>Santi Cos</dct:publisher>
+        <dct:title xml:lang="en">EUMedDevOnto - European Medical Device Ontology</dct:title>
+        <vann:preferredNamespacePrefix>emdo</vann:preferredNamespacePrefix>
+        <vann:preferredNamespaceUri>http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto</vann:preferredNamespaceUri>
+        <rdfs:comment xml:lang="en">An ontology for the formal representation and traceability of medical devices within the European regulatory framework</rdfs:comment>
+        <rdfs:label>EUMedDevOnto - European Medical Device Ontology</rdfs:label>
+        <owl:versionInfo>1.0.0</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/created -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/publisher -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#vann:preferredNamespacePrefix -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#vann:preferredNamespacePrefix"/>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#vann:preferredNamespaceUri -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#vann:preferredNamespaceUri"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#affectsDeviceType -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#affectsDeviceType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:comment xml:lang="en">Establishes a direct semantic relationship between a Risk category and the types of Devices it can affect.</rdfs:comment>
+        <rdfs:label xml:lang="en">affects device type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#fscaAffectsDevice -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#fscaAffectsDevice">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:comment xml:lang="en">Property indicating that a Field Safety Corrective Action affects a specific device.</rdfs:comment>
+        <rdfs:label xml:lang="en">FSCA affects device</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#governedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#governedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Regulation"/>
+        <rdfs:comment xml:lang="en">Links a medical device to the regulatory framework that governs it, such as MDR or IVDR.</rdfs:comment>
+        <rdfs:label xml:lang="en">governed by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasCompetentAuthority -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasCompetentAuthority">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CompetentAuthority"/>
+        <rdfs:comment xml:lang="en">Indicates the competent authority that oversees a manufacturer.</rdfs:comment>
+        <rdfs:label xml:lang="en">has competent authority</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasManufacturer -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasManufacturer">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"/>
+        <rdfs:comment xml:lang="en">Links a device to the legal manufacturer responsible for it.</rdfs:comment>
+        <rdfs:label xml:lang="en">has manufacturer</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasProbability -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasProbability">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Probability"/>
+        <rdfs:comment xml:lang="en">Indicates the probability level of a risk.</rdfs:comment>
+        <rdfs:label xml:lang="en">has probability</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasRiskClass -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasRiskClass">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RiskClass"/>
+        <rdfs:comment xml:lang="en">Assigns an MDR or IVDR risk class to a device.</rdfs:comment>
+        <rdfs:label xml:lang="en">has risk class</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasSeverity -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasSeverity">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Severity"/>
+        <rdfs:comment xml:lang="en">Property linking a risk to its severity level (Critical, High, Medium, Low).</rdfs:comment>
+        <rdfs:label xml:lang="en">has severity</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#involvesDevice -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#involvesDevice">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:comment xml:lang="en">Associates an incident with the device that caused it.</rdfs:comment>
+        <rdfs:label xml:lang="en">involves device</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#locatedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#locatedIn">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country"/>
+        <rdfs:comment xml:lang="en">Country where the manufacturer is legally established.</rdfs:comment>
+        <rdfs:label xml:lang="en">located in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#materializesRisk -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#materializesRisk">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"/>
+        <rdfs:comment xml:lang="en">Identifies which catalogued IMDRF risk has materialised in the incident.</rdfs:comment>
+        <rdfs:label xml:lang="en">materializes risk</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"/>
+        <rdfs:comment xml:lang="en">Links an incident to the manufacturer or reporting entity that reported it.</rdfs:comment>
+        <rdfs:label xml:lang="en">reported by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportedIn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country"/>
+        <rdfs:comment xml:lang="en">Links an Incident to the Country where it was reported.</rdfs:comment>
+        <rdfs:label xml:lang="en">reported in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredFSCA"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+        <rdfs:comment xml:lang="en">Incident that triggered the opening of this FSCA.</rdfs:comment>
+        <rdfs:label xml:lang="en">triggered by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredFSCA -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredFSCA">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"/>
+        <rdfs:comment xml:lang="en">Inverse of triggeredBy. Indicates that an FSCA is triggered by an Incident.</rdfs:comment>
+        <rdfs:label xml:lang="en">triggers FSCA</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#actionDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#actionDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment xml:lang="en">The date when the corrective action (FSCA) was executed or implemented.</rdfs:comment>
+        <rdfs:label xml:lang="en">action date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#authorizationNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#authorizationNumber">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">National authorization code assigned to the manufacturer.</rdfs:comment>
+        <rdfs:label xml:lang="en">authorization number</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#closureDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#closureDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment xml:lang="en">The date when the Field Safety Corrective Action was closed or completed.</rdfs:comment>
+        <rdfs:label xml:lang="en">closure date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#detectionDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#detectionDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment xml:lang="en">The date when the adverse event or problem was first detected.</rdfs:comment>
+        <rdfs:label xml:lang="en">detection date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#deviceName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#deviceName">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Commercial name of the device.</rdfs:comment>
+        <rdfs:label xml:lang="en">device name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eudamedSRN -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eudamedSRN">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Single Registration Number assigned by EUDAMED to manufacturers.</rdfs:comment>
+        <rdfs:label xml:lang="en">EUDAMED SRN</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eventDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eventDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment xml:lang="en">The date when the adverse event actually occurred.</rdfs:comment>
+        <rdfs:label xml:lang="en">event date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasUDIDI -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasUDIDI">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The Unique Device Identification - Device Identifier as required by EUDAMED database.</rdfs:comment>
+        <rdfs:label xml:lang="en">has UDI-DI</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#imdrfCode -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#imdrfCode">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Normalised risk code from the IMDRF nomenclature.</rdfs:comment>
+        <rdfs:label xml:lang="en">IMDRF code</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#intendedPurpose -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#intendedPurpose">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Manufacturer-declared intended purpose of the device.</rdfs:comment>
+        <rdfs:label xml:lang="en">intended purpose</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isActive -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isActive">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="en">Boolean property indicating whether a device requires activation or has active components.</rdfs:comment>
+        <rdfs:label xml:lang="en">is active</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isIVD -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isIVD">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="en">Boolean property that differentiates between medical devices and in vitro diagnostic devices (IVD). Required to distinguish MDR from IVDR regulatory frameworks.</rdfs:comment>
+        <rdfs:label xml:lang="en">is IVD</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isImplantable -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isImplantable">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="en">Boolean property indicating whether a device is implantable in the human body.</rdfs:comment>
+        <rdfs:label xml:lang="en">is implantable</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isReusable -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isReusable">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="en">Boolean property indicating whether the device is designed for reuse or single-use only. Critical for patient safety and incident classification.</rdfs:comment>
+        <rdfs:label xml:lang="en">is reusable</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#patientAge -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#patientAge">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment xml:lang="en">Age of the patient affected by the incident.</rdfs:comment>
+        <rdfs:label xml:lang="en">patient age</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportDate">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment xml:lang="en">Date when the incident was reported to the competent authority.</rdfs:comment>
+        <rdfs:label xml:lang="en">report date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#status -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#status">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Current status of the FSCA (Open or Closed).</rdfs:comment>
+        <rdfs:label xml:lang="en">status</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#udiDi -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#udiDi">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">Unique Device Identification - Device Identifier as required by EUDAMED database.</rdfs:comment>
+        <rdfs:label xml:lang="en">UDI-DI</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://schema.org/MedicalDevice -->
+
+    <owl:Class rdf:about="http://schema.org/MedicalDevice"/>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveDevice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:comment xml:lang="en">Device whose functioning depends on a source of electrical or other non-human energy.</rdfs:comment>
+        <rdfs:label xml:lang="en">Active Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveImplant -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveImplant">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveDevice"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ImplantableDevice"/>
+        <rdfs:comment xml:lang="en">Active device intended to be implanted in the human body (e.g. pacemaker, cochlear implant).</rdfs:comment>
+        <rdfs:label xml:lang="en">Active Implant</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CompetentAuthority -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CompetentAuthority">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
+        <rdfs:comment xml:lang="en">National regulatory body designated by a Member State to enforce MDR/IVDR.</rdfs:comment>
+        <rdfs:label xml:lang="en">Competent Authority</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">EU Member State or EEA country where a manufacturer is established or an incident is reported.</rdfs:comment>
+        <rdfs:label xml:lang="en">Country</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CriticalIncident -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CriticalIncident">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+        <rdfs:comment xml:lang="en">Derived class for incidents materialising a risk of Critical severity (populated via SWRL).</rdfs:comment>
+        <rdfs:label xml:lang="en">Critical Incident</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CybersecurityRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CybersecurityRisk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"/>
+        <rdfs:comment xml:lang="en">Risk arising from an exploitable software vulnerability.</rdfs:comment>
+        <rdfs:label xml:lang="en">Cybersecurity Risk</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device">
+        <rdfs:subClassOf rdf:resource="http://schema.org/MedicalDevice"/>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasManufacturer"/>
+                <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasRiskClass"/>
+                <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isIVD"/>
+                <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isReusable"/>
+                <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A medical device registered in EUDAMED under MDR or IVDR regulation.</rdfs:comment>
+        <rdfs:label xml:lang="en">Device</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://dbpedia.org/resource/Medical_device"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DiagnosticRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DiagnosticRisk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"/>
+        <rdfs:comment xml:lang="en">Risk of diagnostic error produced by an IVD device (false positive, false negative).</rdfs:comment>
+        <rdfs:label xml:lang="en">Diagnostic Risk</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">Action taken by a manufacturer to reduce the risk of death or serious deterioration of health associated with a device already on the market.</rdfs:comment>
+        <rdfs:label xml:lang="en">Field Safety Corrective Action</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDRRiskClass -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDRRiskClass">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RiskClass"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass"/>
+        <rdfs:comment xml:lang="en">Risk band under Regulation EU 2017/746 (A, B, C, D).</rdfs:comment>
+        <rdfs:label xml:lang="en">IVDR Risk Class</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ImplantableDevice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ImplantableDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:comment xml:lang="en">Device intended to be totally or partially introduced into the human body and remain after the procedure.</rdfs:comment>
+        <rdfs:label xml:lang="en">Implantable Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InSituCorrection -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InSituCorrection">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Recall"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SafetyAlert"/>
+        <rdfs:comment xml:lang="en">Corrective action performed on the installed device (e.g. firmware update).</rdfs:comment>
+        <rdfs:label xml:lang="en">In-Situ Correction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InVitroDiagnosticDevice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InVitroDiagnosticDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#governedBy"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDR"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">Device used for examination of specimens derived from the human body under IVDR regulation.</rdfs:comment>
+        <rdfs:label xml:lang="en">In-Vitro Diagnostic Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">Reported adverse event involving one or more medical devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">Incident</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InfectionRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InfectionRisk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InjuryRisk"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MalfunctionRisk"/>
+        <rdfs:comment xml:lang="en">Risk of microbial contamination associated with the device.</rdfs:comment>
+        <rdfs:label xml:lang="en">Infection Risk</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InjuryRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InjuryRisk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MalfunctionRisk"/>
+        <rdfs:comment xml:lang="en">Risk of direct harm to the patient caused by the device.</rdfs:comment>
+        <rdfs:label xml:lang="en">Injury Risk</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RiskClass"/>
+        <rdfs:comment xml:lang="en">Risk band under Regulation EU 2017/745 (I, IIa, IIb, III).</rdfs:comment>
+        <rdfs:label xml:lang="en">MDR Risk Class</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MalfunctionRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MalfunctionRisk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"/>
+        <rdfs:comment xml:lang="en">Risk related to the failure of a component or function of the device.</rdfs:comment>
+        <rdfs:label xml:lang="en">Malfunction Risk</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Organization"/>
+        <rdfs:comment xml:lang="en">Legal entity responsible for the design, manufacture and registration of a medical device.</rdfs:comment>
+        <rdfs:label xml:lang="en">Manufacturer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MaterialRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MaterialRisk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"/>
+        <rdfs:comment xml:lang="en">Risk caused by the biocompatibility or wear of the materials used in the device.</rdfs:comment>
+        <rdfs:label xml:lang="en">Material Risk</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#NearMissIncident -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#NearMissIncident">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident"/>
+        <rdfs:comment xml:lang="en">Event that could have resulted in harm but did not.</rdfs:comment>
+        <rdfs:label xml:lang="en">Near-Miss Incident</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Probability -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Probability">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">Enumeration of probability levels (Low, Medium, High).</rdfs:comment>
+        <rdfs:label xml:lang="en">Probability</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Recall -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Recall">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SafetyAlert"/>
+        <rdfs:comment xml:lang="en">Physical removal of a device from the market or its replacement.</rdfs:comment>
+        <rdfs:label xml:lang="en">Recall</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Regulation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Regulation">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">European regulatory framework governing a device (MDR or IVDR).</rdfs:comment>
+        <rdfs:label xml:lang="en">Regulation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">Identified risk in the IMDRF nomenclature that may affect a device.</rdfs:comment>
+        <rdfs:label xml:lang="en">Risk</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RiskClass -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RiskClass">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">Classification band assigned to a device according to MDR Annex VIII or IVDR Annex VIII.</rdfs:comment>
+        <rdfs:label xml:lang="en">Risk Class</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SafetyAlert -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SafetyAlert">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"/>
+        <rdfs:comment xml:lang="en">Communication to users warning about a newly identified risk.</rdfs:comment>
+        <rdfs:label xml:lang="en">Safety Alert</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SelfTestDevice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SelfTestDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InVitroDiagnosticDevice"/>
+        <rdfs:comment xml:lang="en">IVD device intended by the manufacturer to be used by lay persons in a home environment.</rdfs:comment>
+        <rdfs:label xml:lang="en">Self-Test Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#involvesDevice"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">Incident that led or might have led to death or serious deterioration of health.</rdfs:comment>
+        <rdfs:label xml:lang="en">Serious Incident</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Severity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Severity">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">Enumeration of severity levels (Critical, Serious, Moderate).</rdfs:comment>
+        <rdfs:label xml:lang="en">Severity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SingleUseDevice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SingleUseDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <rdfs:comment xml:lang="en">Device intended to be used on one patient during a single procedure and then discarded.</rdfs:comment>
+        <rdfs:label xml:lang="en">Single-Use Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SoftwareRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SoftwareRisk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"/>
+        <rdfs:comment xml:lang="en">Risk originating from a software defect in the device firmware or application.</rdfs:comment>
+        <rdfs:label xml:lang="en">Software Risk</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#UserNotice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#UserNotice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"/>
+        <rdfs:comment xml:lang="en">Information notice sent to users without requiring immediate action.</rdfs:comment>
+        <rdfs:label xml:lang="en">User Notice</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/Organization -->
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Organization"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://dbpedia.org/resource/Federal_Institute_for_Drugs_and_Medical_Devices -->
+
+    <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Federal_Institute_for_Drugs_and_Medical_Devices">
+        <owl:sameAs rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM"/>
+    
+
+
+    <!-- http://dbpedia.org/resource/France -->
+
+    <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/France">
+        <owl:sameAs rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#France"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#France -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#France"/>
+    
+
+
+    <!-- http://dbpedia.org/resource/Germany -->
+
+    <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Germany">
+        <owl:sameAs rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany"/>
+    
+
+
+    <!-- http://dbpedia.org/resource/Italy -->
+
+    <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Italy">
+        <owl:sameAs rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Italy"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Italy -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Italy"/>
+    
+
+
+    <!-- http://dbpedia.org/resource/Medical_Device_Regulation -->
+
+    <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Medical_Device_Regulation">
+        <owl:sameAs rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR"/>
+    
+
+
+    <!-- http://dbpedia.org/resource/Medtronic -->
+
+    <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Medtronic">
+        <owl:sameAs rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-001"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-001 -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-001"/>
+    
+
+
+    <!-- http://dbpedia.org/resource/Republic_of_Ireland -->
+
+    <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Republic_of_Ireland">
+        <owl:sameAs rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Ireland"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Ireland -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Ireland"/>
+    
+
+
+    <!-- http://dbpedia.org/resource/Roche_Diagnostics -->
+
+    <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Roche_Diagnostics">
+        <owl:sameAs rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-005"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-005 -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-005"/>
+    
+
+
+    <!-- http://dbpedia.org/resource/Siemens_Healthineers -->
+
+    <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Siemens_Healthineers">
+        <owl:sameAs rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-003"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-003 -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-003"/>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ANSM -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ANSM">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CompetentAuthority"/>
+        <rdfs:comment xml:lang="en">French competent authority for medicinal products and medical devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">Agence nationale de securite du medicament</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CompetentAuthority"/>
+        <rdfs:comment xml:lang="en">German competent authority for medical devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">Bundesinstitut fur Arzneimittel und Medizinprodukte</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassA -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDRRiskClass"/>
+        <rdfs:comment xml:lang="en">Lowest risk band under IVDR.</rdfs:comment>
+        <rdfs:label xml:lang="en">Class A</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassB -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassB">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDRRiskClass"/>
+        <rdfs:comment xml:lang="en">Medium-low risk band under IVDR.</rdfs:comment>
+        <rdfs:label xml:lang="en">Class B</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassC -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassC">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDRRiskClass"/>
+        <rdfs:comment xml:lang="en">Medium-high risk band under IVDR (e.g. HbA1c, HIV screening).</rdfs:comment>
+        <rdfs:label xml:lang="en">Class C</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassD -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassD">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDRRiskClass"/>
+        <rdfs:comment xml:lang="en">Highest risk band under IVDR (e.g. HIV confirmation, blood screening).</rdfs:comment>
+        <rdfs:label xml:lang="en">Class D</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassI -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassI">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass"/>
+        <rdfs:comment xml:lang="en">Lowest risk band under MDR (e.g. bandages, stethoscopes).</rdfs:comment>
+        <rdfs:label xml:lang="en">Class I</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIII -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIII">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass"/>
+        <rdfs:comment xml:lang="en">Highest risk band under MDR (e.g. active implants, cardiovascular stents).</rdfs:comment>
+        <rdfs:label xml:lang="en">Class III</rdfs:label>
+        <rdfs:label xml:lang="en">ClassIII</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIIa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIIa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass"/>
+        <rdfs:comment xml:lang="en">Medium-low risk band under MDR (e.g. diagnostic ultrasound).</rdfs:comment>
+        <rdfs:label xml:lang="en">Class IIa</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIIb -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIIb">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass"/>
+        <rdfs:comment xml:lang="en">Medium-high risk band under MDR (e.g. ventilators, infusion pumps).</rdfs:comment>
+        <rdfs:label xml:lang="en">Class IIb</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Severity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+        <eumeddevonto:governedBy rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR"/>
+        <eumeddevonto:hasManufacturer rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-001"/>
+        <eumeddevonto:hasRiskClass rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIII"/>
+        <eumeddevonto:deviceName>HeartMate 3 LVAD</eumeddevonto:deviceName>
+        <eumeddevonto:intendedPurpose>Ventricular assist device for end-stage heart failure</eumeddevonto:intendedPurpose>
+        <eumeddevonto:isActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eumeddevonto:isActive>
+        <eumeddevonto:isImplantable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eumeddevonto:isImplantable>
+        <eumeddevonto:udiDi>(01)00380740009095</eumeddevonto:udiDi>
+        <rdfs:comment xml:lang="en">Left ventricular assist device for end-stage heart failure patients.</rdfs:comment>
+        <rdfs:label xml:lang="en">DEV-001</rdfs:label>
+        <rdfs:label xml:lang="en">HeartMate 3 LVAD</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-002 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-002">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveImplant"/>
+        <eumeddevonto:governedBy rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR"/>
+        <eumeddevonto:hasManufacturer rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-001"/>
+        <eumeddevonto:hasRiskClass rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIII"/>
+        <eumeddevonto:deviceName>Micra AV Transcatheter Pacing System</eumeddevonto:deviceName>
+        <eumeddevonto:isActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eumeddevonto:isActive>
+        <eumeddevonto:isImplantable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eumeddevonto:isImplantable>
+        <eumeddevonto:udiDi>(01)00380740009112</eumeddevonto:udiDi>
+        <rdfs:comment xml:lang="en">Leadless cardiac pacemaker for atrioventricular synchrony.</rdfs:comment>
+        <rdfs:label xml:lang="en">Micra AV Pacing System</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-003 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-003">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ImplantableDevice"/>
+        <eumeddevonto:governedBy rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR"/>
+        <eumeddevonto:hasManufacturer rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-002"/>
+        <eumeddevonto:hasRiskClass rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIII"/>
+        <eumeddevonto:deviceName>Portico Transcatheter Heart Valve</eumeddevonto:deviceName>
+        <eumeddevonto:isActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</eumeddevonto:isActive>
+        <eumeddevonto:isImplantable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eumeddevonto:isImplantable>
+        <eumeddevonto:udiDi>(01)00800002222291</eumeddevonto:udiDi>
+        <rdfs:comment xml:lang="en">Transcatheter aortic valve replacement (TAVI).</rdfs:comment>
+        <rdfs:label xml:lang="en">Portico Transcatheter Heart Valve</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-007 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-007">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveDevice"/>
+        <eumeddevonto:governedBy rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR"/>
+        <eumeddevonto:hasManufacturer rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-003"/>
+        <eumeddevonto:hasRiskClass rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIIa"/>
+        <eumeddevonto:deviceName>ACUSON Sequoia Ultrasound</eumeddevonto:deviceName>
+        <eumeddevonto:isActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eumeddevonto:isActive>
+        <eumeddevonto:isImplantable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</eumeddevonto:isImplantable>
+        <eumeddevonto:udiDi>(01)04054839450001</eumeddevonto:udiDi>
+        <rdfs:comment xml:lang="en">Diagnostic ultrasound imaging system.</rdfs:comment>
+        <rdfs:label xml:lang="en">ACUSON Sequoia Ultrasound</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-011 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-011">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveImplant"/>
+        <eumeddevonto:governedBy rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR"/>
+        <eumeddevonto:hasManufacturer rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-011"/>
+        <eumeddevonto:hasRiskClass rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIII"/>
+        <eumeddevonto:deviceName>Iluvien Intravitreal Implant</eumeddevonto:deviceName>
+        <eumeddevonto:isActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eumeddevonto:isActive>
+        <eumeddevonto:isImplantable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eumeddevonto:isImplantable>
+        <eumeddevonto:udiDi>(01)05391520001011</eumeddevonto:udiDi>
+        <rdfs:comment xml:lang="en">Sustained-release fluocinolone acetonide ocular implant.</rdfs:comment>
+        <rdfs:label xml:lang="en">Iluvien Intravitreal Implant</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-016 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-016">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InVitroDiagnosticDevice"/>
+        <eumeddevonto:governedBy rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDR"/>
+        <eumeddevonto:hasManufacturer rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-005"/>
+        <eumeddevonto:hasRiskClass rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassC"/>
+        <eumeddevonto:deviceName>cobas e 801 Immunoassay Analyzer</eumeddevonto:deviceName>
+        <eumeddevonto:isActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eumeddevonto:isActive>
+        <eumeddevonto:isImplantable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</eumeddevonto:isImplantable>
+        <eumeddevonto:udiDi>(01)04015630001016</eumeddevonto:udiDi>
+        <rdfs:comment xml:lang="en">Automated immunoassay analyser for clinical laboratory.</rdfs:comment>
+        <rdfs:label xml:lang="en">cobas e 801 Immunoassay Analyzer</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-017 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-017">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InVitroDiagnosticDevice"/>
+        <eumeddevonto:governedBy rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDR"/>
+        <eumeddevonto:hasManufacturer rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-005"/>
+        <eumeddevonto:hasRiskClass rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassC"/>
+        <eumeddevonto:deviceName>cobas SARS-CoV-2 RT-PCR Test</eumeddevonto:deviceName>
+        <eumeddevonto:isActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</eumeddevonto:isActive>
+        <eumeddevonto:isImplantable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</eumeddevonto:isImplantable>
+        <eumeddevonto:udiDi>(01)04015630001017</eumeddevonto:udiDi>
+        <rdfs:comment xml:lang="en">Molecular diagnostic test for SARS-CoV-2 detection.</rdfs:comment>
+        <rdfs:label xml:lang="en">cobas SARS-CoV-2 RT-PCR Test</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SafetyAlert"/>
+        <eumeddevonto:triggeredBy rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-001"/>
+        <eumeddevonto:actionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-01</eumeddevonto:actionDate>
+        <eumeddevonto:status>Open</eumeddevonto:status>
+        <rdfs:comment xml:lang="en">Anticoagulation protocol update issued for HeartMate 3 to reduce thrombosis risk.</rdfs:comment>
+        <rdfs:label xml:lang="en">FSCA-001</rdfs:label>
+        <rdfs:label xml:lang="en">FSCA-001 Safety Alert</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-002 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-002">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Recall"/>
+        <eumeddevonto:triggeredBy rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-002"/>
+        <eumeddevonto:actionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-28</eumeddevonto:actionDate>
+        <eumeddevonto:status>Closed</eumeddevonto:status>
+        <rdfs:comment xml:lang="en">Voluntary recall of Micra AV lots manufactured 2022-09 to 2023-03 due to premature battery depletion.</rdfs:comment>
+        <rdfs:label xml:lang="en">FSCA-002 Recall</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-010 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-010">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Recall"/>
+        <eumeddevonto:triggeredBy rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-012"/>
+        <eumeddevonto:actionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-06-30</eumeddevonto:actionDate>
+        <eumeddevonto:status>Closed</eumeddevonto:status>
+        <rdfs:comment xml:lang="en">Recall of cobas SARS-CoV-2 reagent lots CV-2024-0312 to CV-2024-0318.</rdfs:comment>
+        <rdfs:label xml:lang="en">FSCA-010 Recall</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-015 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-015">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InSituCorrection"/>
+        <eumeddevonto:triggeredBy rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-018"/>
+        <eumeddevonto:actionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-10-01</eumeddevonto:actionDate>
+        <eumeddevonto:status>Open</eumeddevonto:status>
+        <rdfs:comment xml:lang="en">Security patch 3.0.1 mandatory on hemodialysis machines with network connectivity module v2.x.</rdfs:comment>
+        <rdfs:label xml:lang="en">FSCA-015 In-Situ Correction</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#France -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#France">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country"/>
+        <rdfs:comment xml:lang="en">France - EU member state.</rdfs:comment>
+        <rdfs:label xml:lang="en">France</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country"/>
+        <rdfs:comment xml:lang="en">Germany - EU member state.</rdfs:comment>
+        <rdfs:label xml:lang="en">Germany</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#HPRA -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#HPRA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CompetentAuthority"/>
+        <rdfs:comment xml:lang="en">Irish competent authority for medical devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">Health Products Regulatory Authority</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#High -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#High">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Probability"/>
+        <rdfs:comment xml:lang="en">High probability of occurrence.</rdfs:comment>
+        <rdfs:label xml:lang="en">High</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident"/>
+        <eumeddevonto:involvesDevice rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-001"/>
+        <eumeddevonto:materializesRisk rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-003"/>
+        <eumeddevonto:reportedIn rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany"/>
+        <eumeddevonto:eventDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-08</eumeddevonto:eventDate>
+        <eumeddevonto:patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">58</eumeddevonto:patientAge>
+        <eumeddevonto:reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-15</eumeddevonto:reportDate>
+        <rdfs:comment xml:lang="en">HeartMate 3 LVAD patient developed ischemic stroke 6 months post-implant; device thrombus confirmed.</rdfs:comment>
+        <rdfs:label xml:lang="en">INC-001</rdfs:label>
+        <rdfs:label xml:lang="en">Incident INC-001</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-002 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-002">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident"/>
+        <eumeddevonto:involvesDevice rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-002"/>
+        <eumeddevonto:materializesRisk rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-009"/>
+        <eumeddevonto:reportedIn rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#France"/>
+        <eumeddevonto:eventDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-29</eumeddevonto:eventDate>
+        <eumeddevonto:patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">72</eumeddevonto:patientAge>
+        <eumeddevonto:reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-03</eumeddevonto:reportDate>
+        <rdfs:comment xml:lang="en">Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected.</rdfs:comment>
+        <rdfs:label xml:lang="en">Incident INC-002</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-012 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-012">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident"/>
+        <eumeddevonto:involvesDevice rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-017"/>
+        <eumeddevonto:materializesRisk rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-015"/>
+        <eumeddevonto:reportedIn rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Italy"/>
+        <eumeddevonto:eventDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-06-10</eumeddevonto:eventDate>
+        <eumeddevonto:reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-06-15</eumeddevonto:reportDate>
+        <rdfs:comment xml:lang="en">cobas SARS-CoV-2 assay failed to detect Omicron BA.2.86 subvariant in seven samples.</rdfs:comment>
+        <rdfs:label xml:lang="en">Incident INC-012</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-018 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-018">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident"/>
+        <eumeddevonto:involvesDevice rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-016"/>
+        <eumeddevonto:materializesRisk rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-018"/>
+        <eumeddevonto:reportedIn rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany"/>
+        <eumeddevonto:eventDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-09-12</eumeddevonto:eventDate>
+        <eumeddevonto:reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-09-15</eumeddevonto:reportDate>
+        <rdfs:comment xml:lang="en">Hemodialysis machine web interface exposed allowing unauthorised session access.</rdfs:comment>
+        <rdfs:label xml:lang="en">Incident INC-018</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDR -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDR">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Regulation"/>
+        <rdfs:comment xml:lang="en">Regulation EU 2017/746 on in vitro diagnostic medical devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">In Vitro Diagnostic Regulation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Ireland -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Ireland">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country"/>
+        <rdfs:comment xml:lang="en">Ireland - EU member state.</rdfs:comment>
+        <rdfs:label xml:lang="en">Ireland</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Italy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Italy">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country"/>
+        <rdfs:comment xml:lang="en">Italy - EU member state.</rdfs:comment>
+        <rdfs:label xml:lang="en">Italy</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Low -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Low">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Probability"/>
+        <rdfs:comment xml:lang="en">Low probability of occurrence.</rdfs:comment>
+        <rdfs:label xml:lang="en">Low</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"/>
+        <eumeddevonto:hasCompetentAuthority rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#HPRA"/>
+        <eumeddevonto:locatedIn rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Ireland"/>
+        <eumeddevonto:authorizationNumber>IE/2017/001234</eumeddevonto:authorizationNumber>
+        <eumeddevonto:eudamedSRN>SRN-IE-MED-0001</eumeddevonto:eudamedSRN>
+        <rdfs:comment xml:lang="en">Irish-based global manufacturer of cardiac and neurological devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">MAN-001</rdfs:label>
+        <rdfs:label xml:lang="en">Medtronic plc</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-002 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-002">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"/>
+        <eumeddevonto:hasCompetentAuthority rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM"/>
+        <eumeddevonto:locatedIn rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany"/>
+        <eumeddevonto:authorizationNumber>DE/2017/005678</eumeddevonto:authorizationNumber>
+        <eumeddevonto:eudamedSRN>SRN-DE-MED-0002</eumeddevonto:eudamedSRN>
+        <rdfs:comment xml:lang="en">German subsidiary of Abbott for cardiovascular devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">Abbott Medical Devices</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-003 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-003">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"/>
+        <eumeddevonto:hasCompetentAuthority rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM"/>
+        <eumeddevonto:locatedIn rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany"/>
+        <eumeddevonto:authorizationNumber>DE/2017/009012</eumeddevonto:authorizationNumber>
+        <eumeddevonto:eudamedSRN>SRN-DE-MED-0003</eumeddevonto:eudamedSRN>
+        <rdfs:comment xml:lang="en">German manufacturer of diagnostic imaging systems.</rdfs:comment>
+        <rdfs:label xml:lang="en">Siemens Healthineers AG</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-005 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-005">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"/>
+        <eumeddevonto:hasCompetentAuthority rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM"/>
+        <eumeddevonto:locatedIn rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany"/>
+        <eumeddevonto:authorizationNumber>DE/2017/007890</eumeddevonto:authorizationNumber>
+        <eumeddevonto:eudamedSRN>SRN-DE-MED-0005</eumeddevonto:eudamedSRN>
+        <rdfs:comment xml:lang="en">German manufacturer of in vitro diagnostic systems.</rdfs:comment>
+        <rdfs:label xml:lang="en">Roche Diagnostics GmbH</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-011 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-011">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"/>
+        <eumeddevonto:hasCompetentAuthority rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ANSM"/>
+        <eumeddevonto:locatedIn rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#France"/>
+        <eumeddevonto:authorizationNumber>UK/2017/003344</eumeddevonto:authorizationNumber>
+        <eumeddevonto:eudamedSRN>SRN-UK-MED-0011</eumeddevonto:eudamedSRN>
+        <rdfs:comment xml:lang="en">Manufacturer of active implants and ocular devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">LivaNova PLC</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Regulation"/>
+        <rdfs:comment xml:lang="en">Regulation EU 2017/745 on medical devices.</rdfs:comment>
+        <rdfs:label xml:lang="en">MDR</rdfs:label>
+        <rdfs:label xml:lang="en">Medical Device Regulation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Medium -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Medium">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Probability"/>
+        <rdfs:comment xml:lang="en">Medium probability of occurrence.</rdfs:comment>
+        <rdfs:label xml:lang="en">Medium</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Moderate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Moderate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Severity"/>
+        <rdfs:comment xml:lang="en">Severity manageable without invasive intervention.</rdfs:comment>
+        <rdfs:label xml:lang="en">Moderate</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-003 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-003">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InjuryRisk"/>
+        <eumeddevonto:hasProbability rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Low"/>
+        <eumeddevonto:hasSeverity rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical"/>
+        <eumeddevonto:imdrfCode>A0201</eumeddevonto:imdrfCode>
+        <rdfs:comment xml:lang="en">Thrombus formation on the device surface leading to embolic events.</rdfs:comment>
+        <rdfs:label xml:lang="en">RSK-003</rdfs:label>
+        <rdfs:label xml:lang="en">Thrombosis - device-related</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-009 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-009">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MalfunctionRisk"/>
+        <eumeddevonto:hasProbability rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Low"/>
+        <eumeddevonto:hasSeverity rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical"/>
+        <eumeddevonto:imdrfCode>A0501</eumeddevonto:imdrfCode>
+        <rdfs:comment xml:lang="en">End-of-life reached earlier than specified, risking therapy interruption.</rdfs:comment>
+        <rdfs:label xml:lang="en">Battery depletion - premature</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-015 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-015">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DiagnosticRisk"/>
+        <eumeddevonto:hasProbability rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Low"/>
+        <eumeddevonto:hasSeverity rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical"/>
+        <eumeddevonto:imdrfCode>B0102</eumeddevonto:imdrfCode>
+        <rdfs:comment xml:lang="en">IVD test fails to detect target condition in an affected individual.</rdfs:comment>
+        <rdfs:label xml:lang="en">False negative result</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-018 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-018">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CybersecurityRisk"/>
+        <eumeddevonto:hasProbability rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Low"/>
+        <eumeddevonto:hasSeverity rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical"/>
+        <eumeddevonto:imdrfCode>B0401</eumeddevonto:imdrfCode>
+        <rdfs:comment xml:lang="en">Exploitable software vulnerability enabling unauthorised device access.</rdfs:comment>
+        <rdfs:label xml:lang="en">Cybersecurity vulnerability</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Serious -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Serious">
+        <rdf:type rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Severity"/>
+        <rdfs:comment xml:lang="en">Severity that may require surgical intervention or hospitalisation.</rdfs:comment>
+        <rdfs:label xml:lang="en">Serious</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#i">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#f">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#r">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Infers the device affected by an FSCA from the incident that triggered it.</rdfs:comment>
+        <rdfs:label>S3</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#involvesDevice"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#i"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#f"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredBy"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#f"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#i"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#fscaAffectsDevice"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#f"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Infers that an incident is critical when it materializes a risk with critical severity.</rdfs:comment>
+        <rdfs:label>S2</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#materializesRisk"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#i"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#r"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasSeverity"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#r"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#i"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CriticalIncident"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#i"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Infers that a device is an active implant when it is both active and implantable.</rdfs:comment>
+        <rdfs:label>S1</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isActive"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d"/>
+                                <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isImplantable"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d"/>
+                                        <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveImplant"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

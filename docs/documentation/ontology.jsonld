@@ -1,0 +1,2534 @@
+[ {
+  "@id" : "_:genid1",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasManufacturer"
+  } ]
+}, {
+  "@id" : "_:genid11",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isActive"
+  } ]
+}, {
+  "@id" : "_:genid13",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ]
+}, {
+  "@id" : "_:genid15",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveImplant"
+  } ]
+}, {
+  "@id" : "_:genid16",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Imp" ],
+  "http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Infers the device affected by an FSCA from the incident that triggered it."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "S3"
+  } ],
+  "http://www.w3.org/2003/11/swrl#body" : [ {
+    "@list" : [ {
+      "@id" : "_:genid22"
+    }, {
+      "@id" : "_:genid20"
+    }, {
+      "@id" : "_:genid18"
+    } ]
+  } ],
+  "http://www.w3.org/2003/11/swrl#head" : [ {
+    "@list" : [ {
+      "@id" : "_:genid24"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid18",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#f"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredBy"
+  } ]
+}, {
+  "@id" : "_:genid2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#cardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasRiskClass"
+  } ]
+}, {
+  "@id" : "_:genid20",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#f"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"
+  } ]
+}, {
+  "@id" : "_:genid22",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#involvesDevice"
+  } ]
+}, {
+  "@id" : "_:genid24",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#f"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#fscaAffectsDevice"
+  } ]
+}, {
+  "@id" : "_:genid25",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Imp" ],
+  "http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Infers that an incident is critical when it materializes a risk with critical severity."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "S2"
+  } ],
+  "http://www.w3.org/2003/11/swrl#body" : [ {
+    "@list" : [ {
+      "@id" : "_:genid31"
+    }, {
+      "@id" : "_:genid29"
+    }, {
+      "@id" : "_:genid27"
+    } ]
+  } ],
+  "http://www.w3.org/2003/11/swrl#head" : [ {
+    "@list" : [ {
+      "@id" : "_:genid33"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid27",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  } ]
+}, {
+  "@id" : "_:genid29",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#r"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasSeverity"
+  } ]
+}, {
+  "@id" : "_:genid3",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#minCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isIVD"
+  } ]
+}, {
+  "@id" : "_:genid31",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#IndividualPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#r"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#materializesRisk"
+  } ]
+}, {
+  "@id" : "_:genid33",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#ClassAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#i"
+  } ],
+  "http://www.w3.org/2003/11/swrl#classPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CriticalIncident"
+  } ]
+}, {
+  "@id" : "_:genid4",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#minCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isReusable"
+  } ]
+}, {
+  "@id" : "_:genid5",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#hasValue" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDR"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#governedBy"
+  } ]
+}, {
+  "@id" : "_:genid6",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#involvesDevice"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ]
+}, {
+  "@id" : "_:genid7",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Imp" ],
+  "http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Infers that a device is an active implant when it is both active and implantable."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "S1"
+  } ],
+  "http://www.w3.org/2003/11/swrl#body" : [ {
+    "@list" : [ {
+      "@id" : "_:genid13"
+    }, {
+      "@id" : "_:genid11"
+    }, {
+      "@id" : "_:genid9"
+    } ]
+  } ],
+  "http://www.w3.org/2003/11/swrl#head" : [ {
+    "@list" : [ {
+      "@id" : "_:genid15"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid9",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom" ],
+  "http://www.w3.org/2003/11/swrl#argument1" : [ {
+    "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d"
+  } ],
+  "http://www.w3.org/2003/11/swrl#argument2" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.w3.org/2003/11/swrl#propertyPredicate" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isImplantable"
+  } ]
+}, {
+  "@id" : "http://dbpedia.org/resource/Federal_Institute_for_Drugs_and_Medical_Devices",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2002/07/owl#sameAs" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM"
+  } ]
+}, {
+  "@id" : "http://dbpedia.org/resource/France",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2002/07/owl#sameAs" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#France"
+  } ]
+}, {
+  "@id" : "http://dbpedia.org/resource/Germany",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2002/07/owl#sameAs" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany"
+  } ]
+}, {
+  "@id" : "http://dbpedia.org/resource/Italy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2002/07/owl#sameAs" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Italy"
+  } ]
+}, {
+  "@id" : "http://dbpedia.org/resource/Medical_Device_Regulation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2002/07/owl#sameAs" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR"
+  } ]
+}, {
+  "@id" : "http://dbpedia.org/resource/Medtronic",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2002/07/owl#sameAs" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-001"
+  } ]
+}, {
+  "@id" : "http://dbpedia.org/resource/Republic_of_Ireland",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2002/07/owl#sameAs" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Ireland"
+  } ]
+}, {
+  "@id" : "http://dbpedia.org/resource/Roche_Diagnostics",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2002/07/owl#sameAs" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-005"
+  } ]
+}, {
+  "@id" : "http://dbpedia.org/resource/Siemens_Healthineers",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/2002/07/owl#sameAs" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-003"
+  } ]
+}, {
+  "@id" : "http://purl.org/dc/terms/created",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/creator",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/description",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/license",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/publisher",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/title",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://schema.org/MedicalDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+}, {
+  "@id" : "http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
+  "http://purl.org/dc/terms/created" : [ {
+    "@value" : "2026-04-15"
+  } ],
+  "http://purl.org/dc/terms/creator" : [ {
+    "@language" : "en",
+    "@value" : "Santi Cos"
+  } ],
+  "http://purl.org/dc/terms/description" : [ {
+    "@language" : "en",
+    "@value" : "OWL-DL ontology modelling the European catalogue of high-risk medical devices and in-vitro diagnostics under MDR (EU 2017/745) and IVDR (EU 2017/746). Covers devices, manufacturers, risks, incidents and Field Safety Corrective Actions (FSCA) registered in EUDAMED."
+  } ],
+  "http://purl.org/dc/terms/license" : [ {
+    "@id" : "https://creativecommons.org/licenses/by/4.0/"
+  } ],
+  "http://purl.org/dc/terms/publisher" : [ {
+    "@value" : "Santi Cos"
+  } ],
+  "http://purl.org/dc/terms/title" : [ {
+    "@language" : "en",
+    "@value" : "EUMedDevOnto - European Medical Device Ontology"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#vann:preferredNamespacePrefix" : [ {
+    "@value" : "emdo"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#vann:preferredNamespaceUri" : [ {
+    "@value" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An ontology for the formal representation and traceability of medical devices within the European regulatory framework"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "EUMedDevOnto - European Medical Device Ontology"
+  } ],
+  "http://www.w3.org/2002/07/owl#versionIRI" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto/1.0.0"
+  } ],
+  "http://www.w3.org/2002/07/owl#versionInfo" : [ {
+    "@value" : "1.0.0"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ANSM",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CompetentAuthority"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "French competent authority for medicinal products and medical devices."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Agence nationale de securite du medicament"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Device whose functioning depends on a source of electrical or other non-human energy."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Active Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveImplant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Active device intended to be implanted in the human body (e.g. pacemaker, cochlear implant)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Active Implant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveDevice"
+  }, {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ImplantableDevice"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CompetentAuthority"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "German competent authority for medical devices."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Bundesinstitut fur Arzneimittel und Medizinprodukte"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassA",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDRRiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Lowest risk band under IVDR."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class A"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassB",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDRRiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Medium-low risk band under IVDR."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class B"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassC",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDRRiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Medium-high risk band under IVDR (e.g. HbA1c, HIV screening)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class C"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassD",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDRRiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Highest risk band under IVDR (e.g. HIV confirmation, blood screening)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class D"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassI",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Lowest risk band under MDR (e.g. bandages, stethoscopes)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class I"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIII",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Highest risk band under MDR (e.g. active implants, cardiovascular stents)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class III"
+  }, {
+    "@language" : "en",
+    "@value" : "ClassIII"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIIa",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Medium-low risk band under MDR (e.g. diagnostic ultrasound)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class IIa"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIIb",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Medium-high risk band under MDR (e.g. ventilators, infusion pumps)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Class IIb"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CompetentAuthority",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "National regulatory body designated by a Member State to enforce MDR/IVDR."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Competent Authority"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  }, {
+    "@id" : "http://xmlns.com/foaf/0.1/Organization"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "EU Member State or EEA country where a manufacturer is established or an incident is reported."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Severity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CriticalIncident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Derived class for incidents materialising a risk of Critical severity (populated via SWRL)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Critical Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CybersecurityRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Risk arising from an exploitable software vulnerability."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Cybersecurity Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#deviceName" : [ {
+    "@value" : "HeartMate 3 LVAD"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#governedBy" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasManufacturer" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-001"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasRiskClass" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIII"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#intendedPurpose" : [ {
+    "@value" : "Ventricular assist device for end-stage heart failure"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isActive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#udiDi" : [ {
+    "@value" : "(01)00380740009095"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Left ventricular assist device for end-stage heart failure patients."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "DEV-001"
+  }, {
+    "@language" : "en",
+    "@value" : "HeartMate 3 LVAD"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-002",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#deviceName" : [ {
+    "@value" : "Micra AV Transcatheter Pacing System"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#governedBy" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasManufacturer" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-001"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasRiskClass" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIII"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isActive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#udiDi" : [ {
+    "@value" : "(01)00380740009112"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveImplant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Leadless cardiac pacemaker for atrioventricular synchrony."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Micra AV Pacing System"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-003",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#deviceName" : [ {
+    "@value" : "Portico Transcatheter Heart Valve"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#governedBy" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasManufacturer" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-002"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasRiskClass" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIII"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isActive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#udiDi" : [ {
+    "@value" : "(01)00800002222291"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ImplantableDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Transcatheter aortic valve replacement (TAVI)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Portico Transcatheter Heart Valve"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-007",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#deviceName" : [ {
+    "@value" : "ACUSON Sequoia Ultrasound"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#governedBy" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasManufacturer" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-003"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasRiskClass" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIIa"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isActive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#udiDi" : [ {
+    "@value" : "(01)04054839450001"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Diagnostic ultrasound imaging system."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ACUSON Sequoia Ultrasound"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-011",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#deviceName" : [ {
+    "@value" : "Iluvien Intravitreal Implant"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#governedBy" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasManufacturer" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-011"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasRiskClass" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassIII"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isActive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#udiDi" : [ {
+    "@value" : "(01)05391520001011"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ActiveImplant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Sustained-release fluocinolone acetonide ocular implant."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Iluvien Intravitreal Implant"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-016",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#deviceName" : [ {
+    "@value" : "cobas e 801 Immunoassay Analyzer"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#governedBy" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDR"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasManufacturer" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-005"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasRiskClass" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassC"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isActive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#udiDi" : [ {
+    "@value" : "(01)04015630001016"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InVitroDiagnosticDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Automated immunoassay analyser for clinical laboratory."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "cobas e 801 Immunoassay Analyzer"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-017",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#deviceName" : [ {
+    "@value" : "cobas SARS-CoV-2 RT-PCR Test"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#governedBy" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDR"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasManufacturer" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-005"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasRiskClass" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ClassC"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isActive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isImplantable" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "false"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#udiDi" : [ {
+    "@value" : "(01)04015630001017"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InVitroDiagnosticDevice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Molecular diagnostic test for SARS-CoV-2 detection."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "cobas SARS-CoV-2 RT-PCR Test"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A medical device registered in EUDAMED under MDR or IVDR regulation."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "http://dbpedia.org/resource/Medical_device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://schema.org/MedicalDevice"
+  }, {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  }, {
+    "@id" : "_:genid1"
+  }, {
+    "@id" : "_:genid2"
+  }, {
+    "@id" : "_:genid3"
+  }, {
+    "@id" : "_:genid4"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DiagnosticRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Risk of diagnostic error produced by an IVD device (false positive, false negative)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Diagnostic Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Action taken by a manufacturer to reduce the risk of death or serious deterioration of health associated with a device already on the market."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Field Safety Corrective Action"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#actionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-02-01"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#status" : [ {
+    "@value" : "Open"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredBy" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-001"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SafetyAlert"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Anticoagulation protocol update issued for HeartMate 3 to reduce thrombosis risk."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FSCA-001"
+  }, {
+    "@language" : "en",
+    "@value" : "FSCA-001 Safety Alert"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-002",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#actionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-02-28"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#status" : [ {
+    "@value" : "Closed"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredBy" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-002"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Recall"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Voluntary recall of Micra AV lots manufactured 2022-09 to 2023-03 due to premature battery depletion."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FSCA-002 Recall"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-010",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#actionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-06-30"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#status" : [ {
+    "@value" : "Closed"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredBy" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-012"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Recall"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Recall of cobas SARS-CoV-2 reagent lots CV-2024-0312 to CV-2024-0318."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FSCA-010 Recall"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA-015",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#actionDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-10-01"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#status" : [ {
+    "@value" : "Open"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredBy" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-018"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InSituCorrection"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Security patch 3.0.1 mandatory on hemodialysis machines with network connectivity module v2.x."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FSCA-015 In-Situ Correction"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#France",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "France - EU member state."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "France"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Germany - EU member state."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Germany"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#HPRA",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CompetentAuthority"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Irish competent authority for medical devices."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Health Products Regulatory Authority"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#High",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Probability"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "High probability of occurrence."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "High"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eventDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-01-08"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#involvesDevice" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-001"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#materializesRisk" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-003"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#patientAge" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "58"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-01-15"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportedIn" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "HeartMate 3 LVAD patient developed ischemic stroke 6 months post-implant; device thrombus confirmed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "INC-001"
+  }, {
+    "@language" : "en",
+    "@value" : "Incident INC-001"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-002",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eventDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-01-29"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#involvesDevice" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-002"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#materializesRisk" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-009"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#patientAge" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#integer",
+    "@value" : "72"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-02-03"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportedIn" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#France"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Incident INC-002"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-012",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eventDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-06-10"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#involvesDevice" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-017"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#materializesRisk" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-015"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-06-15"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportedIn" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Italy"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "cobas SARS-CoV-2 assay failed to detect Omicron BA.2.86 subvariant in seven samples."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Incident INC-012"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#INC-018",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eventDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-09-12"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#involvesDevice" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DEV-016"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#materializesRisk" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-018"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportDate" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2024-09-15"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportedIn" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Hemodialysis machine web interface exposed allowing unauthorised session access."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Incident INC-018"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDR",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Regulation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Regulation EU 2017/746 on in vitro diagnostic medical devices."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "In Vitro Diagnostic Regulation"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#IVDRRiskClass",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Risk band under Regulation EU 2017/746 (A, B, C, D)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "IVDR Risk Class"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RiskClass"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ImplantableDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Device intended to be totally or partially introduced into the human body and remain after the procedure."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Implantable Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InSituCorrection",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Corrective action performed on the installed device (e.g. firmware update)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "In-Situ Correction"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Recall"
+  }, {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SafetyAlert"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InVitroDiagnosticDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Device used for examination of specimens derived from the human body under IVDR regulation."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "In-Vitro Diagnostic Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  }, {
+    "@id" : "_:genid5"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Reported adverse event involving one or more medical devices."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InfectionRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Risk of microbial contamination associated with the device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Infection Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InjuryRisk"
+  }, {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MalfunctionRisk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InjuryRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Risk of direct harm to the patient caused by the device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Injury Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MalfunctionRisk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Ireland",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Ireland - EU member state."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Ireland"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Italy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Italy - EU member state."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Italy"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Low",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Probability"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Low probability of occurrence."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Low"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-001",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#authorizationNumber" : [ {
+    "@value" : "IE/2017/001234"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eudamedSRN" : [ {
+    "@value" : "SRN-IE-MED-0001"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasCompetentAuthority" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#HPRA"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#locatedIn" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Ireland"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Irish-based global manufacturer of cardiac and neurological devices."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MAN-001"
+  }, {
+    "@language" : "en",
+    "@value" : "Medtronic plc"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-002",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#authorizationNumber" : [ {
+    "@value" : "DE/2017/005678"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eudamedSRN" : [ {
+    "@value" : "SRN-DE-MED-0002"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasCompetentAuthority" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#locatedIn" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "German subsidiary of Abbott for cardiovascular devices."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Abbott Medical Devices"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-003",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#authorizationNumber" : [ {
+    "@value" : "DE/2017/009012"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eudamedSRN" : [ {
+    "@value" : "SRN-DE-MED-0003"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasCompetentAuthority" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#locatedIn" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "German manufacturer of diagnostic imaging systems."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Siemens Healthineers AG"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-005",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#authorizationNumber" : [ {
+    "@value" : "DE/2017/007890"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eudamedSRN" : [ {
+    "@value" : "SRN-DE-MED-0005"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasCompetentAuthority" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#BfArM"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#locatedIn" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Germany"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "German manufacturer of in vitro diagnostic systems."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Roche Diagnostics GmbH"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MAN-011",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#authorizationNumber" : [ {
+    "@value" : "UK/2017/003344"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eudamedSRN" : [ {
+    "@value" : "SRN-UK-MED-0011"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasCompetentAuthority" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#ANSM"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#locatedIn" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#France"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Manufacturer of active implants and ocular devices."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "LivaNova PLC"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDR",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Regulation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Regulation EU 2017/745 on medical devices."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MDR"
+  }, {
+    "@language" : "en",
+    "@value" : "Medical Device Regulation"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MDRRiskClass",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Risk band under Regulation EU 2017/745 (I, IIa, IIb, III)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MDR Risk Class"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RiskClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MalfunctionRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Risk related to the failure of a component or function of the device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Malfunction Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Legal entity responsible for the design, manufacture and registration of a medical device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  }, {
+    "@id" : "http://xmlns.com/foaf/0.1/Organization"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MaterialRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Risk caused by the biocompatibility or wear of the materials used in the device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Material Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Medium",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Probability"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Medium probability of occurrence."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Medium"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Moderate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Severity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Severity manageable without invasive intervention."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Moderate"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#NearMissIncident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Event that could have resulted in harm but did not."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Near-Miss Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Probability",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Enumeration of probability levels (Low, Medium, High)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Probability"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-003",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasProbability" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Low"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasSeverity" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#imdrfCode" : [ {
+    "@value" : "A0201"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InjuryRisk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Thrombus formation on the device surface leading to embolic events."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "RSK-003"
+  }, {
+    "@language" : "en",
+    "@value" : "Thrombosis - device-related"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-009",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasProbability" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Low"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasSeverity" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#imdrfCode" : [ {
+    "@value" : "A0501"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#MalfunctionRisk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "End-of-life reached earlier than specified, risking therapy interruption."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Battery depletion - premature"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-015",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasProbability" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Low"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasSeverity" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#imdrfCode" : [ {
+    "@value" : "B0102"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#DiagnosticRisk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "IVD test fails to detect target condition in an affected individual."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "False negative result"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RSK-018",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasProbability" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Low"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasSeverity" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Critical"
+  } ],
+  "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#imdrfCode" : [ {
+    "@value" : "B0401"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CybersecurityRisk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Exploitable software vulnerability enabling unauthorised device access."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Cybersecurity vulnerability"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Recall",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Physical removal of a device from the market or its replacement."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Recall"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SafetyAlert"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Regulation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "European regulatory framework governing a device (MDR or IVDR)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Regulation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Identified risk in the IMDRF nomenclature that may affect a device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RiskClass",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Classification band assigned to a device according to MDR Annex VIII or IVDR Annex VIII."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Risk Class"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SafetyAlert",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Communication to users warning about a newly identified risk."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Safety Alert"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SelfTestDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "IVD device intended by the manufacturer to be used by lay persons in a home environment."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Self-Test Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#InVitroDiagnosticDevice"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Serious",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Severity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Severity that may require surgical intervention or hospitalisation."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Serious"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SeriousIncident",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Incident that led or might have led to death or serious deterioration of health."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Serious Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  }, {
+    "@id" : "_:genid6"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Severity",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Enumeration of severity levels (Critical, Serious, Moderate)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Severity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SingleUseDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Device intended to be used on one patient during a single procedure and then discarded."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Single-Use Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#SoftwareRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Risk originating from a software defect in the device firmware or application."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Software Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#UserNotice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Information notice sent to users without requiring immediate action."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "User Notice"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#actionDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The date when the corrective action (FSCA) was executed or implemented."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "action date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#affectsDeviceType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Establishes a direct semantic relationship between a Risk category and the types of Devices it can affect."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "affects device type"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#authorizationNumber",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "National authorization code assigned to the manufacturer."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "authorization number"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#closureDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The date when the Field Safety Corrective Action was closed or completed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "closure date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#detectionDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The date when the adverse event or problem was first detected."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "detection date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#deviceName",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Commercial name of the device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "device name"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eudamedSRN",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Single Registration Number assigned by EUDAMED to manufacturers."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "EUDAMED SRN"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#eventDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The date when the adverse event actually occurred."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "event date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#fscaAffectsDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Property indicating that a Field Safety Corrective Action affects a specific device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "FSCA affects device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#governedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links a medical device to the regulatory framework that governs it, such as MDR or IVDR."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "governed by"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Regulation"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasCompetentAuthority",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates the competent authority that oversees a manufacturer."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has competent authority"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#CompetentAuthority"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasManufacturer",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links a device to the legal manufacturer responsible for it."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasProbability",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates the probability level of a risk."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has probability"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Probability"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasRiskClass",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Assigns an MDR or IVDR risk class to a device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has risk class"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#RiskClass"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasSeverity",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Property linking a risk to its severity level (Critical, High, Medium, Low)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has severity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Severity"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#hasUDIDI",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The Unique Device Identification - Device Identifier as required by EUDAMED database."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has UDI-DI"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#imdrfCode",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Normalised risk code from the IMDRF nomenclature."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "IMDRF code"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#intendedPurpose",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Manufacturer-declared intended purpose of the device."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "intended purpose"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#involvesDevice",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Associates an incident with the device that caused it."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "involves device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isActive",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Boolean property indicating whether a device requires activation or has active components."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is active"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isIVD",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Boolean property that differentiates between medical devices and in vitro diagnostic devices (IVD). Required to distinguish MDR from IVDR regulatory frameworks."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is IVD"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isImplantable",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Boolean property indicating whether a device is implantable in the human body."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is implantable"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#isReusable",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Boolean property indicating whether the device is designed for reuse or single-use only. Critical for patient safety and incident classification."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is reusable"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#locatedIn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Country where the manufacturer is legally established."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "located in"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#materializesRisk",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Identifies which catalogued IMDRF risk has materialised in the incident."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "materializes risk"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Risk"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#patientAge",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Age of the patient affected by the incident."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "patient age"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#integer"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Date when the incident was reported to the competent authority."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "report date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportedBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links an incident to the manufacturer or reporting entity that reported it."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "reported by"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Manufacturer"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#reportedIn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links an Incident to the Country where it was reported."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "reported in"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Country"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#status",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Current status of the FSCA (Open or Closed)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "status"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Incident that triggered the opening of this FSCA."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "triggered by"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredFSCA"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#triggeredFSCA",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Inverse of triggeredBy. Indicates that an FSCA is triggered by an Incident."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Incident"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "triggers FSCA"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#FSCA"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#udiDi",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Unique Device Identification - Device Identifier as required by EUDAMED database."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#Device"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "UDI-DI"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#vann:preferredNamespacePrefix",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.semanticweb.org/santi.cos/ontologies/2026/eumeddevonto#vann:preferredNamespaceUri",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#d",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Variable" ]
+}, {
+  "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#f",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Variable" ]
+}, {
+  "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#i",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Variable" ]
+}, {
+  "@id" : "http://www.semanticweb.org/uoc/ontologies/2026/eumeddevonto#r",
+  "@type" : [ "http://www.w3.org/2003/11/swrl#Variable" ]
+}, {
+  "@id" : "http://www.w3.org/2001/XMLSchema#date",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
+}, {
+  "@id" : "http://xmlns.com/foaf/0.1/Organization",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+} ]
